@@ -1,6 +1,8 @@
 # Dojix and Greenwick for Windows and Linux
 
-**Work in progress.** One codebase that builds two free, open-source trading journals:
+> **⏸ Paused (December 2026).** The engine, importers and security core are done and match the Mac apps' numbers exactly; the screens are not finished. Want it? Open an issue on [Dojix](https://github.com/djctwo/dojix/issues) or [Greenwick](https://github.com/djctwo/greenwick/issues) and ask. Enough asks and it gets finished.
+
+One codebase that builds two free, open-source trading journals:
 
 - **Dojix** for forex traders (MetaTrader 4/5, cTrader, TradingView, OANDA and more)
 - **Greenwick** for stock and day traders (Thinkorswim, Interactive Brokers, Webull, Schwab and more)
